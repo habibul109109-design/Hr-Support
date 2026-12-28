@@ -1,0 +1,7 @@
+<?xml version="1.0"?><FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@+id/refresh" android:layout_width="match_parent" android:layout_height="match_parent">
+<WebView android:id="@+id/webView" android:layout_width="match_parent" android:layout_height="match_parent"/></androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+<LinearLayout android:id="@+id/offline" android:orientation="vertical" android:gravity="center" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#FFFFFF">
+<TextView android:text="ইন্টারনেট নেই\nঅফলাইন আছেন, আবার চেষ্টা করুন" android:gravity="center" android:textSize="18sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<Button android:id="@+id/retry" android:text="আবার চেষ্টা করুন" android:layout_width="wrap_content" android:layout_height="wrap_content"/></LinearLayout>
+</FrameLayout>
